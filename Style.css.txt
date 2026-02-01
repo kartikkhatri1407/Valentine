@@ -1,0 +1,61 @@
+body {
+  background: #f8c3d6;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Arial Rounded MT Bold", sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 300px;
+}
+
+.emoji {
+  font-size: 40px;
+}
+
+.buttons {
+  position: relative;
+  height: 70px;
+  margin-top: 25px;
+}
+
+button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.yes {
+  background: hotpink;
+  color: white;
+}
+
+.no {
+  position: absolute;
+  left: 140px;
+  background: #eee;
+}
+
+.hint {
+  font-size: 12px;
+  margin-top: 15px;
+  color: #666;
+}
+
+.hidden {
+  display: none;
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 16px;
+  color: hotpink;
+}

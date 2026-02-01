@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Will you be my Valentine?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <div class="emoji">🐱💘</div>
+    <h2>nirali will you be my valentine?</h2>
+
+    <div class="buttons">
+      <button class="yes">Yes 💖</button>
+      <button class="no">No</button>
+    </div>
+
+    <p class="hint">"No" seems a bit shy 😈</p>
+    <p class="result hidden">YAYYY 💕 See you on Valentine’s Day 🥰</p>
+  </div>
+
+  <!-- Confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
